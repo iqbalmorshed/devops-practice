@@ -1,1 +1,1 @@
-conflict line
+1st line
